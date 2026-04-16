@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">SharedPreferences2</string>
+    <string-array name="categorias_array">
+        <item>Deportes</item>
+        <item>Música</item>
+        <item>Cine</item>
+    </string-array>
+</resources>
